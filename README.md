@@ -4,6 +4,7 @@ EZBulk for Wurm Unlimited - Fast item transfers that skip the dialogue menu.
  * Hold SHIFT while dragging an item from a bulk container to transfer all similar items
  * Hold CTRL+SHIFT while dragging and item from a bulk container to transfer the entire content of the container to the desired container.
  * Press STOP OR MAIN MENU (escape by default) to stop the transfer.
+ * Queue transfer commands one after the other
 
 Note:
 Since this requires server communication for each individual transfer, transfers will feel slow, but are faster than doing the same thing manually,
